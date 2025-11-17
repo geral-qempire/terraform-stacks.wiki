@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_storage_account_tiers" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_tiers/v1.0.2"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_tiers/v1.0.3"
 
   # See inputs below for additional required parameters
 }
@@ -35,9 +35,9 @@ Storage Account Tiers Template
 | Name | Source | Version |
 |------|--------|---------|
 | <a name="module_action_group"></a> [action\_group](#module\_action\_group) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_action_group_map/v1.0.0 |
-| <a name="module_rbac_alert_access"></a> [rbac\_alert\_access](#module\_rbac\_alert\_access) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.0.0 |
-| <a name="module_rbac_read_access"></a> [rbac\_read\_access](#module\_rbac\_read\_access) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.0.0 |
-| <a name="module_rbac_write_access"></a> [rbac\_write\_access](#module\_rbac\_write\_access) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.0.0 |
+| <a name="module_rbac_alert_access"></a> [rbac\_alert\_access](#module\_rbac\_alert\_access) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.0.1 |
+| <a name="module_rbac_read_access"></a> [rbac\_read\_access](#module\_rbac\_read\_access) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.0.1 |
+| <a name="module_rbac_write_access"></a> [rbac\_write\_access](#module\_rbac\_write\_access) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.0.1 |
 | <a name="module_region_abbreviations"></a> [region\_abbreviations](#module\_region\_abbreviations) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_region_abbreviations/v1.0.0 |
 | <a name="module_storage_account"></a> [storage\_account](#module\_storage\_account) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_storage_account/v1.0.0 |
 
@@ -119,6 +119,12 @@ Storage Account Tiers Template
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.3` (2025-11-17)
+
+- :twisted_rightwards_arrows:**[PR #5](https://github.com/geral-qempire/terraform-stacks/pull/5)** - Dev
+- fix(storage_account_tier): fix the module references
+- fix(storage_account_tiers): Fix storage account module references
 
 ## `v1.0.2` (2025-11-17)
 

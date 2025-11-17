@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_st_deployment" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/st-deployment/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/st-deployment/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -28,7 +28,7 @@ No providers.
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_storage_account_tiers_stack"></a> [storage\_account\_tiers\_stack](#module\_storage\_account\_tiers\_stack) | git::https://github.com/geral-qempire/terraform-stacks.git | stacks/storage_account_tiers/v1.0.1 |
+| <a name="module_storage_account_tiers_stack"></a> [storage\_account\_tiers\_stack](#module\_storage\_account\_tiers\_stack) | git::https://github.com/geral-qempire/terraform-stacks.git | stacks/storage_account_tiers/v1.0.2 |
 
 ## Resources
 
@@ -87,6 +87,11 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-11-17)
+
+- :twisted_rightwards_arrows:**[PR #5](https://github.com/geral-qempire/terraform-stacks/pull/5)** - Dev
+- fix(storage_account_tiers): Fix storage account module references
 
 ## `v1.0.0` (2025-11-17)
 
