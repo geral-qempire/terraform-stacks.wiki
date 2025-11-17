@@ -11,6 +11,7 @@
         <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#attributes">Attributes</a></li>
         <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#changelog">Changelog</a>
           <ul>
+               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#v101-2025-11-17">v1.0.1 (2025-11-17)</a></li>
                <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#v100-2025-11-17">v1.0.0 (2025-11-17)</a></li>
           </ul>
         </li>
