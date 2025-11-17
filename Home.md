@@ -7,8 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [stacks/st-deployment](/geral-qempire/terraform-stacks/wiki/stacks∕st‒deployment) | v1.0.1 |
-| [stacks/storage_account_tiers](/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers) | v1.0.3 |
+
 
 ## How to Use
 
