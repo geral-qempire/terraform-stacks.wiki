@@ -5,13 +5,13 @@
 <ul>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_deployment"><b>stacks/storage_account_deployment</b></a></summary>
+      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack"><b>stacks/resource_group_stack</b></a></summary>
       <ul>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_deployment#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_deployment#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_deployment#changelog">Changelog</a>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#changelog">Changelog</a>
           <ul>
-               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_deployment#v100-2025-11-21">v1.0.0 (2025-11-21)</a></li>
+               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#v100-2025-11-25">v1.0.0 (2025-11-25)</a></li>
           </ul>
         </li>
       </ul>
@@ -19,13 +19,13 @@
   </li>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers"><b>stacks/storage_account_tiers</b></a></summary>
+      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack"><b>stacks/storage_account_stack</b></a></summary>
       <ul>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#changelog">Changelog</a>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack#changelog">Changelog</a>
           <ul>
-               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_tiers#v100-2025-11-21">v1.0.0 (2025-11-21)</a></li>
+               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack#v100-2025-11-25">v1.0.0 (2025-11-25)</a></li>
           </ul>
         </li>
       </ul>
