@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_resource_group_stack" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/resource_group_stack/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/resource_group_stack/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -30,10 +30,10 @@ module "stacks_resource_group_stack" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_rbac_alert_profile"></a> [rbac\_alert\_profile](#module\_rbac\_alert\_profile) | ../../../terraform-modules/modules/az_rbac_profile_assignment | n/a |
-| <a name="module_rbac_read_profile"></a> [rbac\_read\_profile](#module\_rbac\_read\_profile) | ../../../terraform-modules/modules/az_rbac_profile_assignment | n/a |
-| <a name="module_rbac_write_profile"></a> [rbac\_write\_profile](#module\_rbac\_write\_profile) | ../../../terraform-modules/modules/az_rbac_profile_assignment | n/a |
-| <a name="module_resource_group_name"></a> [resource\_group\_name](#module\_resource\_group\_name) | ../../../terraform-modules/modules/az_name_generator | n/a |
+| <a name="module_rbac_alert_profile"></a> [rbac\_alert\_profile](#module\_rbac\_alert\_profile) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.1.0 |
+| <a name="module_rbac_read_profile"></a> [rbac\_read\_profile](#module\_rbac\_read\_profile) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.1.0 |
+| <a name="module_rbac_write_profile"></a> [rbac\_write\_profile](#module\_rbac\_write\_profile) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.1.0 |
+| <a name="module_resource_group_name"></a> [resource\_group\_name](#module\_resource\_group\_name) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_name_generator/v1.0.0 |
 
 ## Resources
 
@@ -76,6 +76,10 @@ module "stacks_resource_group_stack" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-11-25)
+
+- :twisted_rightwards_arrows:**[PR #10](https://github.com/geral-qempire/terraform-stacks/pull/10)** - chore: update local references to tag references
 
 ## `v1.0.0` (2025-11-25)
 

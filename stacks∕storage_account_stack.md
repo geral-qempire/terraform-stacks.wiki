@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_storage_account_stack" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_stack/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_stack/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -32,15 +32,15 @@ module "stacks_storage_account_stack" {
 
 | Name | Source | Version |
 |------|--------|---------|
-| <a name="module_golden_signal_action_group"></a> [golden\_signal\_action\_group](#module\_golden\_signal\_action\_group) | ../../../terraform-modules/modules/az_action_group_map | n/a |
-| <a name="module_golden_signal_action_group_name"></a> [golden\_signal\_action\_group\_name](#module\_golden\_signal\_action\_group\_name) | ../../../terraform-modules/modules/az_name_generator | n/a |
-| <a name="module_private_endpoint_names"></a> [private\_endpoint\_names](#module\_private\_endpoint\_names) | ../../../terraform-modules/modules/az_name_generator | n/a |
-| <a name="module_private_endpoints"></a> [private\_endpoints](#module\_private\_endpoints) | ../../../terraform-modules/modules/az_private_endpoint | n/a |
-| <a name="module_rbac_alert_profile"></a> [rbac\_alert\_profile](#module\_rbac\_alert\_profile) | ../../../terraform-modules/modules/az_rbac_profile_assignment | n/a |
-| <a name="module_rbac_read_profile"></a> [rbac\_read\_profile](#module\_rbac\_read\_profile) | ../../../terraform-modules/modules/az_rbac_profile_assignment | n/a |
-| <a name="module_rbac_write_profile"></a> [rbac\_write\_profile](#module\_rbac\_write\_profile) | ../../../terraform-modules/modules/az_rbac_profile_assignment | n/a |
-| <a name="module_storage_account"></a> [storage\_account](#module\_storage\_account) | ../../../terraform-modules/modules/az_storage_account | n/a |
-| <a name="module_storage_account_name"></a> [storage\_account\_name](#module\_storage\_account\_name) | ../../../terraform-modules/modules/az_name_generator | n/a |
+| <a name="module_golden_signal_action_group"></a> [golden\_signal\_action\_group](#module\_golden\_signal\_action\_group) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_action_group_map/v1.1.0 |
+| <a name="module_golden_signal_action_group_name"></a> [golden\_signal\_action\_group\_name](#module\_golden\_signal\_action\_group\_name) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_name_generator/v1.0.0 |
+| <a name="module_private_endpoint_names"></a> [private\_endpoint\_names](#module\_private\_endpoint\_names) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_name_generator/v1.0.0 |
+| <a name="module_private_endpoints"></a> [private\_endpoints](#module\_private\_endpoints) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_private_endpoint/v1.0.0 |
+| <a name="module_rbac_alert_profile"></a> [rbac\_alert\_profile](#module\_rbac\_alert\_profile) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.1.0 |
+| <a name="module_rbac_read_profile"></a> [rbac\_read\_profile](#module\_rbac\_read\_profile) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.1.0 |
+| <a name="module_rbac_write_profile"></a> [rbac\_write\_profile](#module\_rbac\_write\_profile) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_rbac_profile_assignment/v1.1.0 |
+| <a name="module_storage_account"></a> [storage\_account](#module\_storage\_account) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_storage_account/v1.0.0 |
+| <a name="module_storage_account_name"></a> [storage\_account\_name](#module\_storage\_account\_name) | git::https://github.com/geral-qempire/terraform-modules.git | modules/az_name_generator/v1.0.0 |
 
 ## Resources
 
@@ -116,6 +116,10 @@ module "stacks_storage_account_stack" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-11-25)
+
+- :twisted_rightwards_arrows:**[PR #10](https://github.com/geral-qempire/terraform-stacks/pull/10)** - chore: update local references to tag references
 
 ## `v1.0.0` (2025-11-25)
 
