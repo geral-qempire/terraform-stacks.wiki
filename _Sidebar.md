@@ -11,6 +11,7 @@
         <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#attributes">Attributes</a></li>
         <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#changelog">Changelog</a>
           <ul>
+               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#v102-2025-11-27">v1.0.2 (2025-11-27)</a></li>
                <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#v101-2025-11-25">v1.0.1 (2025-11-25)</a></li>
                <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#v100-2025-11-25">v1.0.0 (2025-11-25)</a></li>
           </ul>
