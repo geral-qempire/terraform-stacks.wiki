@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_storage_account_stack" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_stack/v1.0.1"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_stack/v1.1.0"
 
   # See inputs below for additional required parameters
 }
@@ -17,7 +17,7 @@ module "stacks_storage_account_stack" {
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.7.5 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | ~> 1.10.7 |
 | <a name="requirement_azapi"></a> [azapi](#requirement\_azapi) | >= 1.13.1 |
 | <a name="requirement_azurerm"></a> [azurerm](#requirement\_azurerm) | >= 4.38.1 |
 | <a name="requirement_random"></a> [random](#requirement\_random) | >= 3.6.0 |
@@ -116,6 +116,10 @@ module "stacks_storage_account_stack" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.1.0` (2025-11-27)
+
+- :twisted_rightwards_arrows:**[PR #13](https://github.com/geral-qempire/terraform-stacks/pull/13)** - feature: update version to match opentofu latest
 
 ## `v1.0.1` (2025-11-25)
 
