@@ -7,6 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
+| [stacks/omni_stack](/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack) | v1.0.0 |
 | [stacks/resource_group_stack](/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack) | v1.0.0 |
 | [stacks/storage_account_stack](/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack) | v1.0.0 |
 
