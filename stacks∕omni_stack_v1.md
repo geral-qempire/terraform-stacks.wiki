@@ -1,0 +1,47 @@
+# Usage
+
+To use this module in your Terraform, refer to the below module example:
+
+```hcl
+module "stacks_omni_stack_v1" {
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/omni_stack_v1/v1.0.0"
+
+  # See inputs below for additional required parameters
+}
+```
+
+# Attributes
+
+<!-- BEGIN_TF_DOCS -->
+## Requirements
+
+No requirements.
+
+## Providers
+
+No providers.
+
+## Modules
+
+No modules.
+
+## Resources
+
+No resources.
+
+## Inputs
+
+No inputs.
+
+## Outputs
+
+No outputs.
+
+<!-- END_TF_DOCS -->
+
+# Changelog
+
+## `v1.0.0` (2025-11-28)
+
+- :twisted_rightwards_arrows:**[PR #19](https://github.com/geral-qempire/terraform-stacks/pull/19)** - Dev
+- Add omni stacks

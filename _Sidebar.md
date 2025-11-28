@@ -5,13 +5,27 @@
 <ul>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack"><b>stacks/omni_stack</b></a></summary>
+      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v1"><b>stacks/omni_stack_v1</b></a></summary>
       <ul>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack#changelog">Changelog</a>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v1#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v1#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v1#changelog">Changelog</a>
           <ul>
-               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack#v100-2025-11-27">v1.0.0 (2025-11-27)</a></li>
+               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v1#v100-2025-11-28">v1.0.0 (2025-11-28)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2"><b>stacks/omni_stack_v2</b></a></summary>
+      <ul>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#usage">Usage</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#attributes">Attributes</a></li>
+        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#changelog">Changelog</a>
+          <ul>
+               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#v100-2025-11-28">v1.0.0 (2025-11-28)</a></li>
           </ul>
         </li>
       </ul>
