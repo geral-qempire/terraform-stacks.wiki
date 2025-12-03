@@ -7,10 +7,10 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [stacks/omni_stack_v1](/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v1) | v1.0.1 |
-| [stacks/omni_stack_v2](/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2) | v1.0.1 |
+| [stacks/omni_stack_v1](/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v1) | v1.0.2 |
+| [stacks/omni_stack_v2](/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2) | v1.0.2 |
 | [stacks/resource_group_stack](/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack) | v1.0.1 |
-| [stacks/storage_account_stack](/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack) | v1.0.1 |
+| [stacks/storage_account_stack](/geral-qempire/terraform-stacks/wiki/stacks∕storage_account_stack) | v1.0.2 |
 
 ## How to Use
 

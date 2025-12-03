@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_omni_stack_v1" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/omni_stack_v1/v1.0.1"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/omni_stack_v1/v1.0.2"
 
   # See inputs below for additional required parameters
 }
@@ -40,6 +40,11 @@ No outputs.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.2` (2025-12-03)
+
+- :twisted_rightwards_arrows:**[PR #21](https://github.com/geral-qempire/terraform-stacks/pull/21)** - Dev
+- Update env0.workflow.yml
 
 ## `v1.0.1` (2025-11-29)
 
