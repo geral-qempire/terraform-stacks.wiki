@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_resource_group_stack" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/resource_group_stack/v1.0.1"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/resource_group_stack/v1.0.2"
 
   # See inputs below for additional required parameters
 }
@@ -76,6 +76,13 @@ module "stacks_resource_group_stack" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.2` (2025-12-04)
+
+- :twisted_rightwards_arrows:**[PR #33](https://github.com/geral-qempire/terraform-stacks/pull/33)** - Dev
+- Update test.tfvars
+- Update test.tfvars
+- Update test.tfvars
 
 ## `v1.0.1` (2025-11-27)
 
