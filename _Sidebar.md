@@ -27,6 +27,7 @@
         <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#attributes">Attributes</a></li>
         <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#changelog">Changelog</a>
           <ul>
+               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#v104-2025-12-04">v1.0.4 (2025-12-04)</a></li>
                <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#v103-2025-12-03">v1.0.3 (2025-12-03)</a></li>
                <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#v102-2025-12-03">v1.0.2 (2025-12-03)</a></li>
                <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕omni_stack_v2#v101-2025-11-29">v1.0.1 (2025-11-29)</a></li>
