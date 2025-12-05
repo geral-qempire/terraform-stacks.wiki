@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "stacks_storage_account_stack" {
-  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_stack/v1.0.0"
+  source = "git::https://github.com/geral-qempire/terraform-stacks.git?ref=stacks/storage_account_stack/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -116,6 +116,11 @@ module "stacks_storage_account_stack" {
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2025-12-05)
+
+- :twisted_rightwards_arrows:**[PR #46](https://github.com/geral-qempire/terraform-stacks/pull/46)** - Update
+- Update README
 
 ## `v1.0.0` (2025-12-05)
 
