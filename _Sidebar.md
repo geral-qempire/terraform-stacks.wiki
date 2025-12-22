@@ -5,20 +5,6 @@
 <ul>
   <li>
     <details>
-      <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕example_stack"><b>stacks/example_stack</b></a></summary>
-      <ul>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕example_stack#usage">Usage</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕example_stack#attributes">Attributes</a></li>
-        <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕example_stack#changelog">Changelog</a>
-          <ul>
-               <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕example_stack#v100-2025-12-10">v1.0.0 (2025-12-10)</a></li>
-          </ul>
-        </li>
-      </ul>
-    </details>
-  </li>
-  <li>
-    <details>
       <summary><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack"><b>stacks/resource_group_stack</b></a></summary>
       <ul>
         <li><a href="/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack#usage">Usage</a></li>
