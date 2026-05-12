@@ -7,8 +7,8 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [stacks/example_stack](/geral-qempire/terraform-stacks/wiki/stacks∕example_stack) | v1.0.0 |
-| [stacks/resource_group_stack](/geral-qempire/terraform-stacks/wiki/stacks∕resource_group_stack) | v1.0.0 |
+| [stacks/genai_hub](/geral-qempire/terraform-stacks/wiki/stacks∕genai_hub) | v1.0.0 |
+| [stacks/genai_project](/geral-qempire/terraform-stacks/wiki/stacks∕genai_project) | v1.0.0 |
 
 ## How to Use
 
