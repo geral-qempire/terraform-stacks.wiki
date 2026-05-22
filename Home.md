@@ -7,6 +7,7 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
+| [stacks/genai_foundry](/geral-qempire/terraform-stacks/wiki/stacks∕genai_foundry) | v1.0.0 |
 | [stacks/genai_hub](/geral-qempire/terraform-stacks/wiki/stacks∕genai_hub) | v1.0.0 |
 | [stacks/genai_project](/geral-qempire/terraform-stacks/wiki/stacks∕genai_project) | v1.0.0 |
 
